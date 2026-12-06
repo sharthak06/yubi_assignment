@@ -1,0 +1,25 @@
+:root {
+  /* Dark mode: light-dark() picks each token's second value; the toggle pins it with [data-theme]. */
+  color-scheme: light dark;
+  --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
+  --text-xs: 0.75rem; --text-sm: 0.875rem; --text-md: 1rem; --text-lg: 1.2rem; --text-xl: 1.44rem; --text-2xl: 1.728rem; --text-3xl: 2.074rem;
+  --text-display-s: 1.44rem; --text-display: 1.728rem; --text-section: 1.2rem; --text-title: 1rem; --text-lead: 1rem;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --ease-in: cubic-bezier(0.7, 0, 0.84, 0); --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-micro: 120ms; --dur-short: 220ms; --dur-long: 420ms;
+  --color-error: light-dark(oklch(48% 0.19 27), oklch(74% 0.15 27)); --color-success: light-dark(oklch(44% 0.12 150), oklch(74% 0.12 150));
+  --container: 1440px; --gutter: 64px; --gap-columns: 32px; --section-gap-s: 120px; --section-gap: 144px; --section-gap-l: 176px;
+  --z-base: 1; --z-raised: 10; --z-dropdown: 100; --z-sticky: 200; --z-sticky-nav: 300; --z-modal: 400; --z-toast: 500; --z-tooltip: 600;
+  --color-paper: light-dark(oklch(84% 0.012 245), oklch(17% 0.016 245)); --color-paper-2: light-dark(oklch(81% 0.012 245), oklch(20% 0.016 245)); --color-paper-3: light-dark(oklch(77% 0.012 245), oklch(24% 0.016 245));
+  --color-ink: light-dark(oklch(16% 0.020 245), oklch(94% 0.008 245)); --color-ink-2: light-dark(oklch(24% 0.018 245), oklch(87% 0.010 245)); --color-muted: light-dark(oklch(38% 0.016 245), oklch(72% 0.014 245));
+  --color-rule: light-dark(oklch(73% 0.013 240), oklch(31% 0.014 240)); --color-rule-2: light-dark(oklch(32% 0.018 240), oklch(72% 0.012 240));
+  --color-accent: light-dark(oklch(45% 0.180 350), oklch(72% 0.150 350)); --color-accent-2: light-dark(oklch(37% 0.160 350), oklch(79% 0.120 350)); --color-accent-ink: light-dark(oklch(97% 0.006 245), oklch(15% 0.020 245)); --color-focus: light-dark(oklch(46% 0.190 350), oklch(76% 0.150 350));
+  --color-sheet: light-dark(oklch(93.5% 0.008 245), oklch(21% 0.016 245));
+  /* App scope: one UI family (no serif on labels), mono for figures only. Both bundled via @fontsource, no CDN. */
+  --font-display: "Hanken Grotesk Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Hanken Grotesk Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-outlier: "IBM Plex Mono", ui-monospace, monospace;
+  --radius-card: 0; --radius-pill: 2px; --rule-hair: 1px; --rule-bar: 2px; --shadow-card: none;
+  --tracking-display: -0.02em; --display-weight: 600;
+}
+:root[data-theme="light"] { color-scheme: light; }
+:root[data-theme="dark"] { color-scheme: dark; }

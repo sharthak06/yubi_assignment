@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Bond pricing</title>
+    <meta name="description" content="Price a bond by yield, clean price or zero curve, and see its risk, cash flows and rate-shift scenario." />
+    <script>
+      // Before first paint, so a saved theme never flashes; ThemeToggle owns it afterwards.
+      try {
+        const t = localStorage.getItem("bond-pricing-theme");
+        if (t === "light" || t === "dark") document.documentElement.dataset.theme = t;
+      } catch {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript><p>This pricing tool needs JavaScript. The same figures are available from the HTTP API under /v1.</p></noscript>
+    <script type="module" src="./main.tsx"></script>
+  </body>
+</html>
