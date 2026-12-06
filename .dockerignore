@@ -1,0 +1,8 @@
+node_modules
+dist
+out
+coverage
+.git
+*.log
+*.pdf
+.claude
