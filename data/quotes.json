@@ -1,0 +1,12 @@
+[
+  { "bondId": "GSEC-2034", "tradeDate": "2025-01-24", "yield": 0.0695 },
+  { "bondId": "UST-2035", "settlementDate": "2025-06-16", "cleanPrice": 98.75, "curveId": "USD-UST" },
+  { "bondId": "UST-2035", "tradeDate": "2025-07-03", "yield": 0.044 },
+  { "bondId": "INR-CORP-2029", "settlementDate": "2025-05-15", "curveId": "INR-GSEC", "spreadBps": 125 },
+  { "bondId": "USD-ZERO-2027", "settlementDate": "2025-07-15", "cleanPrice": 92.4 },
+  { "bondId": "INR-NCD-MONTHLY-2028", "settlementDate": "2025-09-22", "yield": 0.0975 },
+  { "bondId": "EUR-ANNUAL-2030", "settlementDate": "2025-03-03", "yield": -0.0015 },
+  { "bondId": "USD-SHORTSTUB-2031", "settlementDate": "2025-03-10", "cleanPrice": 101.2 },
+  { "bondId": "INR-LONGSTUB-2032", "settlementDate": "2025-03-17", "yield": 0.078 },
+  { "bondId": "USD-ZERO-2027", "settlementDate": "2027-03-01", "cleanPrice": 99.5 }
+]
