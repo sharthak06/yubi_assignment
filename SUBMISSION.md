@@ -4,9 +4,9 @@
 
 **Institution & Roll Identifier:** VIT Bhopal University | 23BCE10712
 
-**GitHub Repository Link:** [URL]
+**GitHub Repository Link:** https://github.com/sharthak06/yubi_assignment
 
-**Target Commit Hash:** [SHA]
+**Target Commit Hash:** 4ab35b7653b7fe4d560aa33f55ae346abff2b8a8
 
 ## 1. Problem Definition
 
