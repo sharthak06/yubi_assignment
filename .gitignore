@@ -1,0 +1,9 @@
+node_modules/
+dist/
+coverage/
+*.log
+out/
+
+# Local-only: the assignment brief and the planning docs (repo follows the brief's layout)
+*.pdf
+openspec/
